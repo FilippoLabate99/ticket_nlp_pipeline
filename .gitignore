@@ -1,0 +1,16 @@
+# Ambienti virtuali 
+ticket_nlp_pipeline_venv/
+venv/
+env/
+
+# File di cache di Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Dati generati
+*.csv
+
+# File di sistema Mac/Windows
+.DS_Store
+Thumbs.db
