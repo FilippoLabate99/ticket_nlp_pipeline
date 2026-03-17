@@ -101,6 +101,6 @@ ticket_nlp_pipeline/
 ```
 
 ## 👨‍💻 Author
-**[Filippo Labate]**
+**Filippo Labate**
 * Data Science and Engineering Graduate (AI Curriculum)
 * [LinkedIn Profile](https://www.linkedin.com/in/filippo-labate-83b88332a/)
